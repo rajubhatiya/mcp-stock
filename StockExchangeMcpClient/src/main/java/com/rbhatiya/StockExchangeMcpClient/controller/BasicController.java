@@ -13,8 +13,9 @@ public class BasicController {
     private final ChatClient chatClient;
 
     public BasicController(ChatClient.Builder builder, ToolCallbackProvider tool) {
-        this.chatClient = builder.defaultSystem("Please prioritize content information" +
-                        "for answering queries. Give short, consize and to the point answer. ")
+        this.chatClient = builder.defaultSystem(
+                "Please prioritize content information" +
+                        "for answering queries. Give short, concise and to the point answer. Also provide short description about given stock.")
                 .defaultToolCallbacks(tool)
                 .build();
     }

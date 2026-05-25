@@ -1,0 +1,22 @@
+spring:
+  application:
+    name: stock-exchange-mcp-client
+
+  ai:
+    openai:
+      api-key: ${OPENAI_API_KEY}
+      chat:
+        options:
+          model: gpt-4o-mini
+
+    mcp:
+      client:
+        sse:
+          connections:
+            my-stock-exchange-server:
+              url: http://localhost:8040
+
+logging:
+  level:
+    org.springframework.ai: DEBUG
+    io.modelcontextprotocol: DEBUG

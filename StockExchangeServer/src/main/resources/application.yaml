@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: stock-exchange-server
+
+  ai:
+    mcp:
+      server:
+        name: my-stock-exchange-server
+        version: 1.0.0
+
+server:
+  port: 8040
+
+logging:
+  level:
+    org.springframework.ai: DEBUG
